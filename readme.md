@@ -21,4 +21,4 @@ Python is a versatile and beginner-friendly programming language. It is widely u
 - [Python Tutorials on W3Schools](https://www.w3schools.com/python/)
 - [FreeCodeCamp Python Course](https://www.freecodecamp.org/)
 
-Happy coding!
+Happy coding! 
